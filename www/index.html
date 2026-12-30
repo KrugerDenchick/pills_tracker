@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Трекер курса (мг)</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hud">
+      <div class="stats">
+        <div>
+          <div class="stat-num yellow" id="doneCount">0/240</div>
+          <div class="stat-label">В галочках</div>
+        </div>
+        <div>
+          <div class="stat-num" id="leftMg">8 700 мг</div>
+          <div class="stat-label">Осталось мг</div>
+        </div>
+        <div>
+          <div class="stat-num yellow" id="totalMg">0 мг</div>
+          <div class="stat-label">Выпито</div>
+        </div>
+      </div>
+      <div class="goal-line">
+        <span id="goalDiff">Осталось дней: 240</span>
+        <strong id="goalPct">0.0%</strong>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressBar"></div>
+      </div>
+    </header>
+
+    <main id="tracker"></main>
+
+    <button class="reset-btn" id="resetBtn" type="button">Сбросить прогресс</button>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

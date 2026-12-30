@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Трекер курса</string>
+    <string name="title_activity_main">Трекер курса</string>
+    <string name="package_name">com.example.pillstracker</string>
+    <string name="custom_url_scheme">com.example.pillstracker</string>
+</resources>
