@@ -3,7 +3,7 @@ workflows:
     name: Build Android APK
     max_build_duration: 30
     environment:
-      java: 17
+      java: 21
       node: 24
     scripts:
       - name: Install dependencies
