@@ -1,0 +1,23 @@
+workflows:
+  android-capacitor-debug:
+    name: Build Android APK
+    max_build_duration: 30
+    environment:
+      java: 17
+      node: 20
+    scripts:
+      - name: Install dependencies
+        script: |
+          npm install
+      - name: Sync Capacitor Android
+        script: |
+          npx cap sync android
+      - name: Set execute permission for gradlew
+        script: |
+          chmod +x android/gradlew
+      - name: Build Debug APK
+        script: |
+          cd android
+          ./gradlew assembleDebug
+    artifacts:
+      - android/app/build/outputs/apk/debug/app-debug.apk
